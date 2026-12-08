@@ -1,0 +1,28 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+
+# User uploads
+data/uploads/
+
+# Local database files
+database/*.db
+
+# Generated model and report files
+models/
+reports/
+
+# IDE settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
